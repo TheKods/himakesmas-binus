@@ -8,6 +8,7 @@ import {
   BookOpen,
   CheckCircle2,
   MapPin,
+  ExternalLink,
 } from "lucide-react";
 import {
   organizationInfo,
@@ -87,7 +88,7 @@ export default function HomePage() {
                 <p className="text-[11px] text-sky-100 mt-0.5">Periode</p>
               </div>
               <div className="rounded-xl bg-white/10 px-4 py-3 border border-white/15">
-                <p className="text-xl font-extrabold text-amber-300">11+1</p>
+                <p className="text-xl font-extrabold text-amber-300">11</p>
                 <p className="text-[11px] text-sky-100 mt-0.5">Pengurus</p>
               </div>
               <div className="rounded-xl bg-white/10 px-4 py-3 border border-white/15">
@@ -410,6 +411,76 @@ export default function HomePage() {
                   </h3>
                 </div>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* BINUS STUDENT ECOSYSTEM QUICK LINKS (inspired by student.binus.ac.id) */}
+      <section className="py-12 bg-[#E2F3FC]/55 border-y border-[#0090D1]/15">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#1078B9]">
+                Ekosistem Mahasiswa BINUS
+              </span>
+              <h2 className="text-xl sm:text-2xl font-extrabold text-[#333333] mt-1">
+                Akses Cepat Portal Resmi BINUS University
+              </h2>
+            </div>
+            <p className="text-xs text-[#5E5E5E]">
+              Seluruh tautan di bawah mengarah langsung ke portal resmi BINUS.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {[
+              {
+                title: "Gabung BINUS",
+                desc: "Informasi pendaftaran, program studi, dan jadwal admisi BINUS.",
+                href: "https://gabung.binus.ac.id/?utm_source=binus_website&utm_medium=internal_header&utm_content=student-activity.binus.ac.id&utm_campaign=gabung_binus_link",
+                tag: "Admisi",
+              },
+              {
+                title: "Student Portal BINUS",
+                desc: "Layanan mahasiswa, SAT, organisasi, konseling, dan soft skills.",
+                href: "https://student.binus.ac.id/",
+                tag: "Mahasiswa",
+              },
+              {
+                title: "Student Activity BINUS",
+                desc: "Portal himpunan, UKM, dan komunitas mahasiswa BINUS University.",
+                href: "https://student-activity.binus.ac.id/",
+                tag: "Organisasi",
+              },
+              {
+                title: "BINUS Support & PPKPT",
+                desc: "Pusat bantuan, kampus aman, dan dukungan layanan mahasiswa.",
+                href: "https://support.binus.ac.id/?utm_source=binus.ac.id&utm_medium=website&utm_campaign=campaign-launch",
+                tag: "Support",
+              },
+            ].map((portal) => (
+              <a
+                key={portal.title}
+                href={portal.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group bg-white rounded-2xl p-5 border border-slate-200/80 hover:border-[#0090D1] shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-3"
+              >
+                <div className="space-y-1.5">
+                  <div className="flex items-center justify-between">
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-[#1078B9] bg-[#E2F3FC] px-2.5 py-0.5 rounded-full">
+                      {portal.tag}
+                    </span>
+                    <ExternalLink className="w-4 h-4 text-[#0090D1] group-hover:translate-x-0.5 transition-transform" />
+                  </div>
+                  <h3 className="text-base font-bold text-[#333333] group-hover:text-[#1078B9] transition-colors">
+                    {portal.title}
+                  </h3>
+                  <p className="text-xs text-[#5E5E5E] leading-relaxed">
+                    {portal.desc}
+                  </p>
+                </div>
+              </a>
             ))}
           </div>
         </div>

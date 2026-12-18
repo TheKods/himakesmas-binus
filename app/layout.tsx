@@ -1,20 +1,20 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans, Inter } from "next/font/google";
+import { Open_Sans, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { StatusBanner } from "@/components/StatusBanner";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { organizationInfo } from "@/data/organization";
 
-const plusJakarta = Plus_Jakarta_Sans({
+const openSans = Open_Sans({
   subsets: ["latin"],
-  variable: "--font-plus-jakarta",
+  variable: "--font-open-sans",
   display: "swap",
 });
 
-const inter = Inter({
+const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-plus-jakarta",
   display: "swap",
 });
 
@@ -54,9 +54,9 @@ export default function RootLayout({
   return (
     <html
       lang="id"
-      className={`${plusJakarta.variable} ${inter.variable}`}
+      className={`${openSans.variable} ${plusJakarta.variable}`}
     >
-      <body className="min-h-screen flex flex-col bg-white text-brand-navy antialiased">
+      <body className="min-h-screen flex flex-col bg-white text-[#333333] antialiased">
         <StatusBanner />
         <Header />
         <main className="flex-1">{children}</main>

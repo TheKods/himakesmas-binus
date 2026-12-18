@@ -9,12 +9,13 @@
   --brand-gold: #C5A45A;
   --brand-gold-soft: #EFE6D0;
   --binus-blue: #0090D1;
-  --binus-blue-dark: #006FA3;
+  --binus-blue-dark: #1078B9;
+  --binus-sky: #E2F3FC;
   --binus-orange: #F3931B;
-  --binus-orange-dark: #DB800E;
-  --text-primary: #1A1A1A;
-  --text-secondary: #475569;
-  --border-subtle: #E2E8F0;
+  --binus-orange-dark: #E48118;
+  --text-primary: #333333;
+  --text-secondary: #5E5E5E;
+  --border-subtle: #D8D8D8;
 }
 
 @theme inline {
@@ -28,9 +29,10 @@
   --color-brand-gold-soft: var(--brand-gold-soft);
   --color-binus-blue: var(--binus-blue);
   --color-binus-blue-dark: var(--binus-blue-dark);
+  --color-binus-sky: var(--binus-sky);
   --color-binus-orange: var(--binus-orange);
   --color-binus-orange-dark: var(--binus-orange-dark);
-  --font-sans: var(--font-plus-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-open-sans), var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
 }
 
 html {
@@ -40,7 +42,7 @@ html {
 body {
   background-color: var(--brand-white);
   color: var(--text-primary);
-  font-family: var(--font-plus-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-open-sans), var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }

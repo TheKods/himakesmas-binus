@@ -12,7 +12,7 @@ export const organizationMembers: OrganizationMember[] = [
     period: organizationPeriod,
     description:
       "Memimpin arah strategis HIMAKESMAS, mengoordinasikan seluruh divisi, serta mewakili organisasi dalam komunikasi dan kemitraan.",
-    image: "/images/avatar-placeholder.svg",
+    image: "/images/members/ketua-umum.jpeg",
     initials: "AP",
   },
   {
@@ -36,7 +36,7 @@ export const organizationMembers: OrganizationMember[] = [
     period: organizationPeriod,
     description:
       "Mengelola tata persuratan, notulensi rapat, pengarsipan dokumen organisasi, serta ketertiban administrasi kepengurusan.",
-    image: "/images/avatar-placeholder.svg",
+    image: "/images/members/sekretaris.jpeg",
     initials: "AP",
   },
   {
@@ -48,7 +48,7 @@ export const organizationMembers: OrganizationMember[] = [
     period: organizationPeriod,
     description:
       "Menyusun perencanaan anggaran, mencatat arus keuangan secara transparan, serta menyusun laporan pertanggungjawaban keuangan.",
-    image: "/images/avatar-placeholder.svg",
+    image: "/images/members/bendahara.jpeg",
     initials: "FA",
   },
   {
@@ -59,8 +59,8 @@ export const organizationMembers: OrganizationMember[] = [
     tier: "division",
     period: organizationPeriod,
     description:
-      "Merancang kaderisasi, pelatihan kepemimpinan, serta penguatan kapasitas dan solidaritas internal pengurus maupun anggota.",
-    image: "/images/avatar-placeholder.svg",
+      "Merancang kaderisasi, pelatihan kepemimpinan (LDK-A & LDK-CP), serta penguatan kapasitas dan solidaritas internal pengurus.",
+    image: "/images/members/kepala-divisi-psdm.jpeg",
     initials: "AS",
   },
   {
@@ -72,7 +72,7 @@ export const organizationMembers: OrganizationMember[] = [
     period: organizationPeriod,
     description:
       "Menginisiasi forum kajian ilmiah, diskusi isu kesehatan masyarakat, literasi riset, dan penguatan wawasan akademik mahasiswa.",
-    image: "/images/avatar-placeholder.svg",
+    image: "/images/members/kepala-divisi-akademik-dan-keilmuan.jpeg",
     initials: "NR",
   },
   {
@@ -84,7 +84,7 @@ export const organizationMembers: OrganizationMember[] = [
     period: organizationPeriod,
     description:
       "Membangun jejaring komunikasi eksternal, menjalin relasi dengan komunitas kesehatan, serta mengelola kerja sama lintas institusi.",
-    image: "/images/avatar-placeholder.svg",
+    image: "/images/members/kepala-divisi-humas-dan-kemitraan.jpeg",
     initials: "CA",
   },
   {
@@ -96,7 +96,7 @@ export const organizationMembers: OrganizationMember[] = [
     period: organizationPeriod,
     description:
       "Mengelola identitas visual, publikasi digital, konten edukasi kesehatan, serta dokumentasi informasi resmi HIMAKESMAS.",
-    image: "/images/avatar-placeholder.svg",
+    image: "/images/members/kepala-divisi-media-dan-informasi.jpeg",
     initials: "AG",
   },
   {
@@ -107,7 +107,7 @@ export const organizationMembers: OrganizationMember[] = [
     tier: "division",
     period: organizationPeriod,
     description:
-      "Merancang dan mengoordinasikan program penyuluhan kesehatan, aksi sosial, serta kolaborasi langsung bersama masyarakat.",
+      "Merancang dan mengoordinasikan program penyuluhan kesehatan, aksi sosial (P2M), serta kolaborasi langsung bersama masyarakat.",
     image: "/images/members/kepala-divisi-pengabdian-masyarakat.jpeg",
     initials: "AF",
   },
@@ -120,7 +120,7 @@ export const organizationMembers: OrganizationMember[] = [
     period: organizationPeriod,
     description:
       "Memfasilitasi pengembangan potensi non-akademik, kreativitas, olahraga, serta kegiatan kebersamaan mahasiswa kesehatan masyarakat.",
-    image: "/images/avatar-placeholder.svg",
+    image: "/images/members/kepala-divisi-minat-dan-bakat.jpeg",
     initials: "PA",
   },
   {
@@ -132,20 +132,7 @@ export const organizationMembers: OrganizationMember[] = [
     period: organizationPeriod,
     description:
       "Mengembangkan inisiatif kemandirian dana organisasi, merchandise resmi, serta keterampilan kewirausahaan berbasis kesehatan.",
-    image: "/images/avatar-placeholder.svg",
+    image: "/images/members/kepala-divisi-kewirausahaan.jpeg",
     initials: "SN",
-  },
-  {
-    id: "divisi-event-operasional",
-    name: "Belum diisi",
-    role: "Kepala Divisi Event dan Operasional",
-    division: "Event dan Operasional",
-    tier: "division",
-    period: organizationPeriod,
-    description:
-      "Slot posisi ini disiapkan untuk pengelolaan operasional kegiatan, logistik, dan koordinasi teknis acara setelah data pengurus dikonfirmasi.",
-    image: "/images/avatar-vacant.svg",
-    initials: "--",
-    vacant: true,
   },
 ];

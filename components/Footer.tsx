@@ -1,26 +1,54 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Mail, AtSign, MapPin, ShieldAlert } from "lucide-react";
+import { Mail, AtSign, MapPin, ExternalLink, ShieldAlert } from "lucide-react";
 import { footerNavigation } from "@/data/navigation";
 import { organizationInfo, organizationStatus } from "@/data/organization";
 
+const BINUS_PORTAL_LINKS = [
+  {
+    label: "Gabung BINUS",
+    href: "https://gabung.binus.ac.id/?utm_source=binus_website&utm_medium=internal_header&utm_content=student-activity.binus.ac.id&utm_campaign=gabung_binus_link",
+  },
+  {
+    label: "BINUS Student Portal",
+    href: "https://student.binus.ac.id/",
+  },
+  {
+    label: "Student Activity BINUS",
+    href: "https://student-activity.binus.ac.id/",
+  },
+  {
+    label: "BINUS Support & Layanan",
+    href: "https://support.binus.ac.id/?utm_source=binus.ac.id&utm_medium=website&utm_campaign=campaign-launch",
+  },
+  {
+    label: "Beasiswa BINUS",
+    href: "https://binus.ac.id/scholarship/",
+  },
+];
+
 export function Footer() {
   return (
-    <footer className="bg-brand-navy text-white border-t-4 border-binus-blue">
+    <footer className="bg-brand-navy text-white border-t-4 border-[#0090D1]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
           {/* Brand Column */}
-          <div className="lg:col-span-5 space-y-4">
+          <div className="lg:col-span-4 space-y-4">
             <div className="flex flex-wrap items-center gap-3">
-              <div className="bg-white rounded-xl px-3 py-1.5 inline-flex items-center">
+              <a
+                href="https://binus.ac.id/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-white rounded-xl px-3 py-1.5 inline-flex items-center hover:opacity-95 transition-opacity"
+              >
                 <Image
-                  src="/logo/binus-university-logo.svg"
-                  alt="BINUS University"
-                  width={132}
-                  height={44}
-                  className="h-9 w-auto"
+                  src="/logo/binus-official-logo.svg"
+                  alt="BINUS University Official Logo"
+                  width={106}
+                  height={62}
+                  className="h-10 w-auto"
                 />
-              </div>
+              </a>
               <Link href="/" className="inline-flex items-center gap-2.5">
                 <Image
                   src={organizationInfo.logoPath}
@@ -39,17 +67,17 @@ export function Footer() {
                 </div>
               </Link>
             </div>
-            <p className="text-sm text-binus-orange font-semibold">
+            <p className="text-sm text-[#F3931B] font-semibold">
               &ldquo;{organizationInfo.tagline}&rdquo;
             </p>
-            <p className="text-sm text-slate-300 leading-relaxed max-w-md">
+            <p className="text-sm text-slate-300 leading-relaxed">
               {organizationInfo.aboutSummary}
             </p>
           </div>
 
           {/* Organization Links */}
           <div className="lg:col-span-2">
-            <h3 className="text-xs font-bold uppercase tracking-wider text-binus-orange mb-4">
+            <h3 className="text-xs font-bold uppercase tracking-wider text-[#F3931B] mb-4">
               Organisasi
             </h3>
             <ul className="space-y-2.5 text-sm">
@@ -63,15 +91,6 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
-            </ul>
-          </div>
-
-          {/* Programs Links */}
-          <div className="lg:col-span-2">
-            <h3 className="text-xs font-bold uppercase tracking-wider text-binus-orange mb-4">
-              Publikasi &amp; Agenda
-            </h3>
-            <ul className="space-y-2.5 text-sm">
               {footerNavigation.programs.map((item) => (
                 <li key={item.href}>
                   <Link
@@ -85,23 +104,45 @@ export function Footer() {
             </ul>
           </div>
 
+          {/* Official BINUS Portals */}
+          <div className="lg:col-span-3">
+            <h3 className="text-xs font-bold uppercase tracking-wider text-[#F3931B] mb-4">
+              Portal Resmi BINUS
+            </h3>
+            <ul className="space-y-2.5 text-sm">
+              {BINUS_PORTAL_LINKS.map((item) => (
+                <li key={item.label}>
+                  <a
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-slate-300 hover:text-white transition-colors"
+                  >
+                    <span>{item.label}</span>
+                    <ExternalLink className="w-3 h-3 text-[#0090D1]" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
           {/* Contact & Social Placeholders */}
           <div className="lg:col-span-3 space-y-3">
-            <h3 className="text-xs font-bold uppercase tracking-wider text-binus-orange mb-4">
+            <h3 className="text-xs font-bold uppercase tracking-wider text-[#F3931B] mb-4">
               Kontak &amp; Media Sosial
             </h3>
             <div className="flex items-start gap-2.5 text-sm text-slate-300">
-              <Mail className="w-4 h-4 text-binus-orange shrink-0 mt-0.5" />
+              <Mail className="w-4 h-4 text-[#F3931B] shrink-0 mt-0.5" />
               <span className="break-all">
                 {organizationInfo.contact.emailPlaceholder}
               </span>
             </div>
             <div className="flex items-start gap-2.5 text-sm text-slate-300">
-              <AtSign className="w-4 h-4 text-binus-orange shrink-0 mt-0.5" />
+              <AtSign className="w-4 h-4 text-[#F3931B] shrink-0 mt-0.5" />
               <span>{organizationInfo.contact.instagramPlaceholder}</span>
             </div>
             <div className="flex items-start gap-2.5 text-sm text-slate-300">
-              <MapPin className="w-4 h-4 text-binus-orange shrink-0 mt-0.5" />
+              <MapPin className="w-4 h-4 text-[#F3931B] shrink-0 mt-0.5" />
               <span>{organizationInfo.contact.locationPlaceholder}</span>
             </div>
           </div>
@@ -109,7 +150,7 @@ export function Footer() {
 
         {/* Status Note */}
         <div className="mt-10 p-4 rounded-xl bg-white/5 border border-white/10 flex items-start gap-3">
-          <ShieldAlert className="w-5 h-5 text-binus-orange shrink-0 mt-0.5" />
+          <ShieldAlert className="w-5 h-5 text-[#F3931B] shrink-0 mt-0.5" />
           <div className="text-xs text-slate-300 leading-relaxed">
             <p className="font-semibold text-white mb-0.5">
               Status Organisasi: {organizationStatus.label}
