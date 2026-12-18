@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" role="img" aria-label="Foto Profil Placeholder Pengurus">
-  <rect width="240" height="240" rx="120" fill="#142B45"/>
-  <circle cx="120" cy="92" r="38" fill="#123D35" stroke="#C5A45A" stroke-width="3"/>
-  <path d="M54 202C64 162 88 144 120 144C152 144 176 162 186 202" fill="#123D35" stroke="#C5A45A" stroke-width="3" stroke-linecap="round"/>
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" role="img" aria-label="Foto Profil Placeholder Pengurus">
+  <rect width="240" height="240" rx="120" fill="#0F2942"/>
+  <circle cx="120" cy="92" r="38" fill="#0090D1" stroke="#F3931B" stroke-width="3"/>
+  <path d="M54 202C64 162 88 144 120 144C152 144 176 162 186 202" fill="#0090D1" stroke="#F3931B" stroke-width="3" stroke-linecap="round"/>
 </svg>

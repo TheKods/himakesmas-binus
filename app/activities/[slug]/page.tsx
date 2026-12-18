@@ -60,7 +60,7 @@ export default async function ActivityDetailPage({
             <span className="px-3 py-1 rounded-full bg-white/15 text-white text-xs font-bold">
               {activity.category}
             </span>
-            <span className="px-3 py-1 rounded-full bg-brand-gold text-brand-navy text-xs font-bold">
+            <span className="px-3 py-1 rounded-full bg-brand-gold text-white text-xs font-bold shadow-sm">
               {activity.statusBadge}
             </span>
           </div>

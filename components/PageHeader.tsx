@@ -15,8 +15,8 @@ export function PageHeader({
   breadcrumbLabel,
 }: PageHeaderProps) {
   return (
-    <section className="relative bg-gradient-to-br from-binus-blue-dark via-brand-navy to-brand-green-dark text-white overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(197,164,90,0.16),transparent_48%)] pointer-events-none" />
+    <section className="relative bg-gradient-to-br from-[#0090D1] via-[#1078B9] to-[#0F2942] text-white overflow-hidden">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(243,147,27,0.18),transparent_48%)] pointer-events-none" />
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-18">
         <nav
           aria-label="Breadcrumb"

@@ -65,7 +65,7 @@ export function ArticleFilter({ articles, categories }: ArticleFilterProps) {
                 className="object-cover transition-transform duration-300 group-hover:scale-103"
               />
               {article.isSample && (
-                <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-brand-gold text-brand-navy text-[11px] font-bold">
+                <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-brand-gold text-white text-[11px] font-bold shadow-sm">
                   {article.sampleLabel}
                 </span>
               )}

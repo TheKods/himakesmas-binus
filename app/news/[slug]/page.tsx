@@ -55,7 +55,7 @@ export default async function ArticleDetailPage({
               {article.category}
             </span>
             {article.isSample && (
-              <span className="px-3 py-1 rounded-full bg-brand-gold text-brand-navy text-xs font-bold">
+              <span className="px-3 py-1 rounded-full bg-brand-gold text-white text-xs font-bold shadow-sm">
                 {article.sampleLabel}
               </span>
             )}

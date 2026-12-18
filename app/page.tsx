@@ -340,7 +340,7 @@ export default function HomePage() {
                     sizes="(max-width: 768px) 100vw, 33vw"
                     className="object-cover"
                   />
-                  <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-brand-gold text-brand-navy text-[11px] font-bold">
+                  <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-brand-gold text-white text-[11px] font-bold shadow-sm">
                     {article.sampleLabel}
                   </span>
                 </Link>
@@ -502,7 +502,7 @@ export default function HomePage() {
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-brand-gold text-brand-navy text-sm font-bold hover:opacity-95 transition-opacity"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-brand-gold text-white text-sm font-bold hover:bg-binus-orange-dark transition-colors shadow-sm"
             >
               <span>Hubungi HIMAKESMAS</span>
               <ArrowRight className="w-4 h-4" />
