@@ -26,49 +26,50 @@ export default function HomePage() {
 
   return (
     <div>
-      {/* HERO SECTION */}
-      <section className="relative overflow-hidden bg-brand-navy text-white">
+      {/* HERO SECTION — Academic Graph-Paper Editorial Style */}
+      <section className="relative overflow-hidden bg-[#F8FAFA] text-brand-navy border-b border-slate-200/80">
         <Image
           src="/images/hero-illustration.svg"
-          alt="Ilustrasi HIMAKESMAS Kesehatan Masyarakat"
+          alt="Ilustrasi akademik kesehatan masyarakat HIMAKESMAS"
           fill
           priority
-          className="object-cover opacity-90"
+          className="object-cover object-center pointer-events-none select-none"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-brand-green-dark/92 via-brand-green/82 to-brand-navy/75" />
+        <div className="absolute inset-0 bg-gradient-to-b from-white/55 via-white/35 to-[#F4F6F5]/85 pointer-events-none" />
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32">
-          <div className="max-w-3xl space-y-6">
-            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-brand-gold/40 text-brand-gold text-xs font-bold tracking-wider uppercase">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-18 sm:py-24 lg:py-28">
+          <div className="max-w-3xl mx-auto text-center space-y-6">
+            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border border-brand-green/20 text-brand-green text-xs font-bold tracking-wider uppercase shadow-sm">
               <span>{organizationInfo.contextLine}</span>
             </span>
 
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08]">
+            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black tracking-[0.06em] text-brand-navy leading-none">
               {organizationInfo.shortName}
-              <span className="block text-xl sm:text-2xl lg:text-3xl font-semibold text-slate-200 mt-3">
-                {organizationInfo.fullName}
-              </span>
             </h1>
 
-            <p className="text-brand-gold font-semibold text-base sm:text-lg">
-              &ldquo;{organizationInfo.tagline}&rdquo;
+            <p className="text-lg sm:text-xl lg:text-2xl font-semibold text-brand-green italic">
+              ( {organizationInfo.fullName} )
             </p>
 
-            <p className="text-slate-200 text-base sm:text-lg leading-relaxed max-w-2xl">
+            <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl mx-auto bg-white/75 backdrop-blur-[2px] px-5 py-3 rounded-2xl border border-slate-200/70">
               {organizationInfo.heroDescription}
             </p>
 
-            <div className="flex flex-wrap items-center gap-4 pt-2">
+            <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.16em] text-brand-gold">
+              &ldquo;{organizationInfo.tagline}&rdquo;
+            </p>
+
+            <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <Link
                 href="/about"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-brand-gold text-brand-navy font-bold text-sm hover:opacity-95 transition-opacity shadow-md"
+                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-brand-gold text-brand-navy font-extrabold text-sm tracking-wide hover:opacity-95 transition-opacity shadow-md"
               >
                 <span>Discover More</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
                 href="/activities"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 text-white border border-white/25 font-semibold text-sm hover:bg-white/20 transition-colors"
+                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-brand-green text-white font-semibold text-sm tracking-wide hover:bg-brand-green-light transition-colors shadow-md"
               >
                 <span>Explore Activities</span>
               </Link>
@@ -76,31 +77,31 @@ export default function HomePage() {
           </div>
 
           {/* Quick Institutional Highlights */}
-          <div className="mt-14 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl">
-            <div className="rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 p-5">
-              <p className="text-2xl font-extrabold text-brand-gold">2026</p>
-              <p className="text-sm font-semibold text-white mt-1">
+          <div className="mt-14 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto">
+            <div className="rounded-2xl bg-white/90 backdrop-blur-sm border border-slate-200/80 p-5 shadow-sm text-center">
+              <p className="text-2xl font-extrabold text-brand-green">2026</p>
+              <p className="text-sm font-bold text-brand-navy mt-1">
                 Tahun Pengembangan
               </p>
-              <p className="text-xs text-slate-300 mt-1">
+              <p className="text-xs text-slate-600 mt-1">
                 Penyusunan identitas, struktur, dan tata kelola awal.
               </p>
             </div>
-            <div className="rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 p-5">
-              <p className="text-2xl font-extrabold text-brand-gold">11 + 1</p>
-              <p className="text-sm font-semibold text-white mt-1">
+            <div className="rounded-2xl bg-white/90 backdrop-blur-sm border border-slate-200/80 p-5 shadow-sm text-center">
+              <p className="text-2xl font-extrabold text-brand-green">11 + 1</p>
+              <p className="text-sm font-bold text-brand-navy mt-1">
                 Struktur Kepengurusan
               </p>
-              <p className="text-xs text-slate-300 mt-1">
+              <p className="text-xs text-slate-600 mt-1">
                 11 pengurus terdata &amp; 1 slot divisi menunggu konfirmasi.
               </p>
             </div>
-            <div className="rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 p-5">
-              <p className="text-2xl font-extrabold text-brand-gold">6 Misi</p>
-              <p className="text-sm font-semibold text-white mt-1">
+            <div className="rounded-2xl bg-white/90 backdrop-blur-sm border border-slate-200/80 p-5 shadow-sm text-center">
+              <p className="text-2xl font-extrabold text-brand-green">6 Misi</p>
+              <p className="text-sm font-bold text-brand-navy mt-1">
                 Pilar Kontribusi
               </p>
-              <p className="text-xs text-slate-300 mt-1">
+              <p className="text-xs text-slate-600 mt-1">
                 Akademik, riset, kepemimpinan, edukasi, dan kolaborasi.
               </p>
             </div>
