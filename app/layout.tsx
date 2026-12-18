@@ -23,6 +23,11 @@ const siteUrl =
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  icons: {
+    icon: "/favicon.ico",
+    shortcut: "/favicon.ico",
+    apple: "/favicon.ico",
+  },
   title: {
     default: `${organizationInfo.shortName} — ${organizationInfo.fullName}`,
     template: `%s | ${organizationInfo.shortName}`,

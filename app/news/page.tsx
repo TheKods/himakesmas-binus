@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { Calendar, Clock, ArrowRight, Info } from "lucide-react";
+import { Calendar, Clock, ArrowRight, ExternalLink, Info } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
 import { ArticleFilter } from "@/components/ArticleFilter";
 import { articleCategories, articles } from "@/data/articles";
@@ -95,7 +95,7 @@ export default function NewsPage() {
                   {featuredArticle.summary}
                 </p>
 
-                <div className="pt-2">
+                <div className="pt-2 flex flex-wrap items-center gap-3">
                   <Link
                     href={`/news/${featuredArticle.slug}`}
                     className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-brand-green text-white text-sm font-semibold hover:bg-brand-green-light transition-colors"
@@ -103,6 +103,15 @@ export default function NewsPage() {
                     <span>Baca Artikel Utama</span>
                     <ArrowRight className="w-4 h-4" />
                   </Link>
+                  <a
+                    href={featuredArticle.externalUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#0090D1] text-white text-sm font-semibold hover:bg-[#1078B9] transition-colors"
+                  >
+                    <span>Buka {featuredArticle.externalLabel}</span>
+                    <ExternalLink className="w-4 h-4" />
+                  </a>
                 </div>
               </div>
             </div>

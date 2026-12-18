@@ -23,6 +23,9 @@ export const articles: Article[] = [
     featured: true,
     isSample: true,
     sampleLabel: "Contoh Artikel",
+    externalUrl:
+      "https://student.binus.ac.id/2026/12/mengenal-diskriminasi-terhadap-penyandang-disabilitas-dan-cara-mewujudkan-kampus-inklusif/",
+    externalLabel: "Artikel BINUS Student",
     content: [
       "Artikel ini merupakan contoh konten redaksi untuk memperlihatkan struktur halaman publikasi HIMAKESMAS sebelum artikel asli diterbitkan.",
       "Literasi kesehatan masyarakat menjadi fondasi penting dalam mendorong perilaku hidup bersih, pencegahan penyakit tidak menular, serta kesiapsiagaan komunitas menghadapi isu kesehatan lingkungan. Tanpa komunikasi yang jelas, hasil kajian ilmiah sering kali sulit menjangkau masyarakat luas.",
@@ -43,6 +46,8 @@ export const articles: Article[] = [
     thumbnailAlt: "Ilustrasi artikel budaya riset mahasiswa",
     isSample: true,
     sampleLabel: "Contoh Artikel",
+    externalUrl: "https://binus.ac.id/category/research/",
+    externalLabel: "Riset BINUS University",
     content: [
       "Tulisan ini adalah contoh artikel untuk kategori Research dan dapat diganti dengan publikasi ilmiah mahasiswa setelah tersedia.",
       "Budaya riset tidak selalu dimulai dari penelitian berskala besar. Mahasiswa dapat memulainya dari kelompok belajar rutin, bedah artikel jurnal kesehatan masyarakat, serta latihan merumuskan pertanyaan penelitian yang relevan dengan persoalan di sekitar kampus dan kota.",
@@ -62,6 +67,9 @@ export const articles: Article[] = [
     thumbnailAlt: "Ilustrasi artikel edukasi kesehatan inklusif",
     isSample: true,
     sampleLabel: "Contoh Artikel",
+    externalUrl:
+      "https://student.binus.ac.id/2026/11/5d-active-bystander-5-cara-mencegah-kekerasan-tanpa-membahayakan-diri/",
+    externalLabel: "Artikel BINUS Student",
     content: [
       "Konten ini disediakan sebagai contoh artikel kategori Education.",
       "Edukasi kesehatan yang efektif bukan sekadar menyampaikan istilah medis, melainkan menerjemahkan pengetahuan ilmiah menjadi langkah praktis yang realistis bagi audiens. Penggunaan struktur visual yang bersih, kontras warna yang ramah mata, dan bahasa yang tidak menghakimi membantu pesan lebih mudah diterima.",
@@ -81,6 +89,8 @@ export const articles: Article[] = [
     thumbnailAlt: "Ilustrasi artikel pengabdian masyarakat",
     isSample: true,
     sampleLabel: "Contoh Artikel",
+    externalUrl: "https://teachforindonesia.org/",
+    externalLabel: "Teach For Indonesia BINUS",
     content: [
       "Artikel ini merupakan contoh tulisan pada kategori Community Service.",
       "Program pengabdian masyarakat akan jauh lebih bermakna apabila dirancang bersama warga, bukan hanya untuk warga. Proses mendengarkan kebutuhan setempat, memahami konteks budaya, serta melibatkan tokoh komunitas menjadikan edukasi kesehatan lebih berkelanjutan.",
@@ -100,6 +110,8 @@ export const articles: Article[] = [
     thumbnailAlt: "Ilustrasi artikel berita organisasi HIMAKESMAS",
     isSample: true,
     sampleLabel: "Contoh Artikel",
+    externalUrl: "https://student-activity.binus.ac.id/",
+    externalLabel: "Student Activity BINUS",
     content: [
       "Artikel ini adalah contoh berita organisasi untuk menampilkan format rubrik Organization News.",
       "Pada tahun 2026, HIMAKESMAS berfokus pada penyusunan kerangka identitas, visi dan misi, struktur kepengurusan awal, serta portal web yang transparan dan mudah diperbarui.",

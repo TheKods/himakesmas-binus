@@ -9,6 +9,7 @@ import {
   ListChecks,
   Camera,
   Info,
+  ExternalLink,
 } from "lucide-react";
 import { activities } from "@/data/activities";
 
@@ -147,20 +148,32 @@ export default async function ActivityDetailPage({
             </div>
 
             <div className="p-6 rounded-2xl bg-brand-navy text-white space-y-3">
-              <div className="flex items-center gap-2 text-brand-gold text-xs font-bold uppercase tracking-wider">
+              <div className="flex items-center gap-2 text-[#F3931B] text-xs font-bold uppercase tracking-wider">
                 <Info className="w-4 h-4" />
-                <span>Informasi Konfirmasi</span>
+                <span>Portal Resmi BINUS</span>
               </div>
               <p className="text-sm text-slate-200 leading-relaxed">
-                Tertarik berkolaborasi atau ingin mendapatkan pembaruan saat
-                jadwal kegiatan ini dikonfirmasi? Silakan hubungi tim kami.
+                Lihat informasi program kemahasiswaan resmi atau daftar melalui
+                portal Gabung BINUS University.
               </p>
-              <Link
-                href="/contact"
-                className="inline-flex items-center justify-center w-full px-4 py-2.5 rounded-xl bg-brand-gold text-brand-navy text-sm font-bold hover:opacity-95 transition-opacity"
+              <a
+                href={activity.externalUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-xl bg-[#0090D1] text-white text-sm font-bold hover:bg-[#1078B9] transition-colors"
               >
-                Hubungi HIMAKESMAS
-              </Link>
+                <span>Buka {activity.externalLabel}</span>
+                <ExternalLink className="w-4 h-4" />
+              </a>
+              <a
+                href="https://gabung.binus.ac.id/?utm_source=binus_website&utm_medium=internal_header&utm_content=student-activity.binus.ac.id&utm_campaign=gabung_binus_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-xl bg-[#F3931B] text-white text-sm font-bold hover:bg-[#E48118] transition-colors"
+              >
+                <span>Gabung BINUS · Mulai Dari Sini</span>
+                <ExternalLink className="w-4 h-4" />
+              </a>
             </div>
           </aside>
         </div>

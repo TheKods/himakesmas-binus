@@ -90,9 +90,9 @@ export function Header() {
                 title="45 Tahun BINUS"
               >
                 <Image
-                  src="/logo/binus-45-badge.svg"
+                  src="/logo/binus-45-official.svg"
                   alt="45 Tahun BINUS"
-                  width={84}
+                  width={96}
                   height={40}
                   className="h-9 w-auto"
                 />

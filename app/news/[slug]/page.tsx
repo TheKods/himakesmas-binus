@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Calendar, Clock, User, Info } from "lucide-react";
+import { ArrowLeft, Calendar, Clock, User, Info, ExternalLink } from "lucide-react";
 import { articles } from "@/data/articles";
 
 interface ArticleDetailPageProps {
@@ -109,6 +109,26 @@ export default async function ArticleDetailPage({
           {article.content.map((paragraph, index) => (
             <p key={index}>{paragraph}</p>
           ))}
+        </div>
+
+        <div className="p-5 rounded-2xl bg-[#E2F3FC] border border-[#0090D1]/25 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-wider text-[#1078B9]">
+              Referensi Portal Resmi BINUS
+            </p>
+            <p className="text-sm text-[#333333] mt-0.5">
+              Baca berita dan artikel mahasiswa resmi di {article.externalLabel}.
+            </p>
+          </div>
+          <a
+            href={article.externalUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#0090D1] text-white text-sm font-bold hover:bg-[#1078B9] transition-colors shrink-0"
+          >
+            <span>Buka {article.externalLabel}</span>
+            <ExternalLink className="w-4 h-4" />
+          </a>
         </div>
 
         {/* Related Articles */}

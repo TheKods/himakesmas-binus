@@ -1,7 +1,10 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { Send, CheckCircle2, Info } from "lucide-react";
+import { Send, CheckCircle2, Info, ExternalLink } from "lucide-react";
+
+const GABUNG_BINUS_URL =
+  "https://gabung.binus.ac.id/?utm_source=binus_website&utm_medium=internal_header&utm_content=student-activity.binus.ac.id&utm_campaign=gabung_binus_link";
 
 export function ContactForm() {
   const [name, setName] = useState("");
@@ -32,18 +35,29 @@ export function ContactForm() {
           eksternal. Setelah kanal resmi aktif, formulir ini dapat dihubungkan
           ke layanan formulir atau email resmi HIMAKESMAS.
         </p>
-        <button
-          type="button"
-          onClick={() => {
-            setSubmitted(false);
-            setName("");
-            setEmail("");
-            setMessage("");
-          }}
-          className="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-brand-green text-white text-sm font-semibold hover:bg-brand-green-light transition-colors"
-        >
-          Kirim Pesan Lain
-        </button>
+        <div className="flex flex-wrap items-center justify-center gap-3">
+          <a
+            href={GABUNG_BINUS_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-[#F3931B] text-white text-sm font-bold hover:bg-[#E48118] transition-colors"
+          >
+            <span>Lanjut ke Gabung BINUS</span>
+            <ExternalLink className="w-4 h-4" />
+          </a>
+          <button
+            type="button"
+            onClick={() => {
+              setSubmitted(false);
+              setName("");
+              setEmail("");
+              setMessage("");
+            }}
+            className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-brand-green text-white text-sm font-semibold hover:bg-brand-green-light transition-colors"
+          >
+            Kirim Pesan Lain
+          </button>
+        </div>
       </div>
     );
   }
@@ -135,13 +149,24 @@ export function ContactForm() {
         />
       </div>
 
-      <button
-        type="submit"
-        className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-brand-green text-white text-sm font-semibold hover:bg-brand-green-light transition-colors shadow-sm w-full sm:w-auto"
-      >
-        <Send className="w-4 h-4" />
-        <span>Kirim Pesan</span>
-      </button>
+      <div className="flex flex-wrap items-center gap-3">
+        <button
+          type="submit"
+          className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-brand-green text-white text-sm font-semibold hover:bg-brand-green-light transition-colors shadow-sm w-full sm:w-auto"
+        >
+          <Send className="w-4 h-4" />
+          <span>Kirim Pesan</span>
+        </button>
+        <a
+          href={GABUNG_BINUS_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-[#F3931B] text-white text-sm font-bold hover:bg-[#E48118] transition-colors shadow-sm w-full sm:w-auto"
+        >
+          <span>Hubungi via Gabung BINUS</span>
+          <ExternalLink className="w-4 h-4" />
+        </a>
+      </div>
     </form>
   );
 }

@@ -38,6 +38,8 @@ export const activities: Activity[] = [
     ],
     documentationNote:
       "Dokumentasi resmi akan diunggah setelah pelaksanaan LDK-A & LDK-CP HIMAKESMAS 2026 terverifikasi.",
+    externalUrl: "https://student-activity.binus.ac.id/",
+    externalLabel: "Student Activity BINUS",
   },
   {
     slug: "health-for-community-edukasi-dan-cek-kesehatan",
@@ -76,6 +78,8 @@ export const activities: Activity[] = [
     ],
     documentationNote:
       "Belum ada foto dokumentasi asli karena program masih berada pada tahap perencanaan 2026.",
+    externalUrl: "https://teachforindonesia.org/",
+    externalLabel: "Teach For Indonesia BINUS",
   },
   {
     slug: "seminar-nasional-kesehatan-masyarakat-dan-mental-health",
@@ -114,6 +118,8 @@ export const activities: Activity[] = [
     ],
     documentationNote:
       "Dokumentasi akan ditampilkan setelah seminar resmi diselenggarakan.",
+    externalUrl: "https://student.binus.ac.id/",
+    externalLabel: "BINUS Student Portal",
   },
   {
     slug: "welcoming-party-dan-expo-himakesmas-2026",
@@ -146,6 +152,9 @@ export const activities: Activity[] = [
     ],
     documentationNote:
       "Dokumentasi resmi akan diperbarui setelah pelaksanaan Expo dan Welcoming Party.",
+    externalUrl:
+      "https://gabung.binus.ac.id/?utm_source=binus_website&utm_medium=internal_header&utm_content=student-activity.binus.ac.id&utm_campaign=gabung_binus_link",
+    externalLabel: "Gabung BINUS",
   },
   {
     slug: "p2m-pengabdian-masyarakat-phbs-dan-donor-darah",
@@ -178,5 +187,7 @@ export const activities: Activity[] = [
     ],
     documentationNote:
       "Dokumentasi foto asli hanya akan ditampilkan setelah kegiatan P2M benar-benar terlaksana.",
+    externalUrl: "https://teachforindonesia.org/",
+    externalLabel: "Teach For Indonesia BINUS",
   },
 ];

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Calendar, MapPin, ArrowRight, FolderClock } from "lucide-react";
+import { Calendar, MapPin, ArrowRight, ExternalLink, FolderClock } from "lucide-react";
 import type { Activity, ActivityStatus } from "@/types";
 
 interface ActivityTabsProps {
@@ -114,13 +114,24 @@ export function ActivityTabs({ activities }: ActivityTabsProps) {
                   </div>
                 </div>
 
-                <Link
-                  href={`/activities/${activity.slug}`}
-                  className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-green hover:text-brand-navy transition-colors"
-                >
-                  <span>Lihat Rincian & Agenda</span>
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
+                <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+                  <Link
+                    href={`/activities/${activity.slug}`}
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-green hover:text-brand-navy transition-colors"
+                  >
+                    <span>Lihat Rincian</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                  <a
+                    href={activity.externalUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0090D1] hover:text-[#F3931B] transition-colors"
+                  >
+                    <span>{activity.externalLabel}</span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+                </div>
               </div>
             </article>
           ))}

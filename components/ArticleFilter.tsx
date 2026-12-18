@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Calendar, Clock, ArrowRight } from "lucide-react";
+import { Calendar, Clock, ArrowRight, ExternalLink } from "lucide-react";
 import type { Article, ArticleCategory } from "@/types";
 
 interface ArticleFilterProps {
@@ -90,18 +90,29 @@ export function ArticleFilter({ articles, categories }: ArticleFilterProps) {
                 {article.summary}
               </p>
 
-              <div className="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
-                <span className="inline-flex items-center gap-1.5">
-                  <Calendar className="w-3.5 h-3.5 text-brand-gold" />
-                  {article.publishedAt}
-                </span>
-                <Link
-                  href={`/news/${article.slug}`}
-                  className="inline-flex items-center gap-1 font-semibold text-brand-green hover:text-brand-navy transition-colors"
+              <div className="mt-5 pt-4 border-t border-slate-100 space-y-2.5 text-xs text-slate-500">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="inline-flex items-center gap-1.5">
+                    <Calendar className="w-3.5 h-3.5 text-brand-gold" />
+                    {article.publishedAt}
+                  </span>
+                  <Link
+                    href={`/news/${article.slug}`}
+                    className="inline-flex items-center gap-1 font-semibold text-brand-green hover:text-brand-navy transition-colors"
+                  >
+                    <span>Baca Ringkasan</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
+                <a
+                  href={article.externalUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 font-bold text-[#0090D1] hover:text-[#F3931B] transition-colors"
                 >
-                  <span>Baca</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </Link>
+                  <span>Buka {article.externalLabel}</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
               </div>
             </div>
           </article>

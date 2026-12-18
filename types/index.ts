@@ -55,6 +55,8 @@ export interface Article {
   featured?: boolean;
   isSample: boolean;
   sampleLabel: string;
+  externalUrl: string;
+  externalLabel: string;
   content: string[];
 }
 
@@ -81,6 +83,8 @@ export interface Activity {
   isIllustration: boolean;
   agenda: ActivityAgendaItem[];
   documentationNote: string;
+  externalUrl: string;
+  externalLabel: string;
 }
 
 export type GalleryCategory =
@@ -99,4 +103,6 @@ export interface GalleryItem {
   image: string;
   alt: string;
   label: string;
+  externalUrl: string;
+  externalLabel: string;
 }

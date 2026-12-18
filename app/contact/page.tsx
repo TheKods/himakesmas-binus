@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
-import { Mail, AtSign, MapPin, Clock, ShieldAlert } from "lucide-react";
+import { Mail, AtSign, MapPin, Clock, ShieldAlert, ExternalLink } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
 import { ContactForm } from "@/components/ContactForm";
 import { organizationInfo, organizationStatus } from "@/data/organization";
+
+const GABUNG_BINUS_URL =
+  "https://gabung.binus.ac.id/?utm_source=binus_website&utm_medium=internal_header&utm_content=student-activity.binus.ac.id&utm_campaign=gabung_binus_link";
+const BINUS_SUPPORT_URL =
+  "https://support.binus.ac.id/?utm_source=binus.ac.id&utm_medium=website&utm_campaign=campaign-launch";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -21,7 +26,44 @@ export default function ContactPage() {
       />
 
       <section className="py-16 sm:py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+          {/* Official Gabung BINUS Direct CTA */}
+          <div className="rounded-3xl bg-gradient-to-r from-[#0090D1] via-[#1078B9] to-brand-navy p-6 sm:p-8 text-white flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-md">
+            <div className="space-y-1.5 max-w-2xl">
+              <span className="inline-block text-[11px] font-bold uppercase tracking-[0.16em] text-[#F3931B] bg-white/10 px-3 py-1 rounded-full">
+                Portal Resmi BINUS University
+              </span>
+              <h2 className="text-xl sm:text-2xl font-extrabold">
+                Ingin Mendaftar atau Menghubungi Layanan Resmi BINUS?
+              </h2>
+              <p className="text-sm text-sky-100 leading-relaxed">
+                Akses langsung portal resmi Gabung BINUS University untuk
+                informasi pendaftaran, program studi, konsultasi, dan layanan
+                mahasiswa BINUS.
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-3 shrink-0">
+              <a
+                href={GABUNG_BINUS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#F3931B] hover:bg-[#E48118] text-white text-sm font-bold shadow-sm transition-colors"
+              >
+                <span>Gabung BINUS · Mulai Dari Sini</span>
+                <ExternalLink className="w-4 h-4" />
+              </a>
+              <a
+                href={BINUS_SUPPORT_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/15 hover:bg-white/25 text-white text-sm font-semibold border border-white/25 transition-colors"
+              >
+                <span>BINUS Support</span>
+                <ExternalLink className="w-4 h-4" />
+              </a>
+            </div>
+          </div>
+
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             {/* Contact Info Placeholders */}
             <div className="lg:col-span-5 space-y-6">
