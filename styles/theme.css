@@ -1,0 +1,38 @@
+:root {
+  --brand-green: #123D35;
+  --brand-green-light: #1A5248;
+  --brand-green-dark: #0C2A24;
+  --brand-navy: #142B45;
+  --brand-navy-light: #1D3B5E;
+  --brand-white: #FFFFFF;
+  --brand-gray: #F4F6F5;
+  --brand-gold: #C5A45A;
+  --brand-gold-soft: #EFE6D0;
+  --text-primary: #142B45;
+  --text-secondary: #475569;
+  --border-subtle: #E2E8E6;
+}
+
+@theme inline {
+  --color-brand-green: var(--brand-green);
+  --color-brand-green-light: var(--brand-green-light);
+  --color-brand-green-dark: var(--brand-green-dark);
+  --color-brand-navy: var(--brand-navy);
+  --color-brand-navy-light: var(--brand-navy-light);
+  --color-brand-gray: var(--brand-gray);
+  --color-brand-gold: var(--brand-gold);
+  --color-brand-gold-soft: var(--brand-gold-soft);
+  --font-sans: var(--font-plus-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--brand-white);
+  color: var(--text-primary);
+  font-family: var(--font-plus-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}

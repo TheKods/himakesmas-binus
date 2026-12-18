@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none" role="img" aria-label="Ilustrasi Hero HIMAKESMAS Kesehatan Masyarakat">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C2A24"/>
+      <stop offset="52%" stop-color="#123D35"/>
+      <stop offset="100%" stop-color="#142B45"/>
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="0.78" cy="0.28" r="0.45">
+      <stop offset="0%" stop-color="#C5A45A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#C5A45A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="emeraldGlow" cx="0.2" cy="0.75" r="0.4">
+      <stop offset="0%" stop-color="#2D7A68" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#123D35" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#heroBg)"/>
+  <rect width="1600" height="900" fill="url(#goldGlow)"/>
+  <rect width="1600" height="900" fill="url(#emeraldGlow)"/>
+  <!-- Subtle Academic Grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1">
+    <path d="M0 150H1600M0 300H1600M0 450H1600M0 600H1600M0 750H1600"/>
+    <path d="M200 0V900M400 0V900M600 0V900M800 0V900M1000 0V900M1200 0V900M1400 0V900"/>
+  </g>
+  <!-- Editorial Geometric Community & Health Network on Right -->
+  <g transform="translate(930, 140)">
+    <circle cx="300" cy="300" r="240" stroke="#C5A45A" stroke-opacity="0.24" stroke-width="1.5" stroke-dasharray="6 8"/>
+    <circle cx="300" cy="300" r="175" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+    <circle cx="300" cy="300" r="110" fill="#142B45" fill-opacity="0.72" stroke="#C5A45A" stroke-opacity="0.55" stroke-width="2"/>
+    <!-- Health Pulse Line -->
+    <path d="M90 300H210L242 248L286 355L322 272L352 300H510" stroke="#C5A45A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Community Nodes -->
+    <circle cx="300" cy="60" r="16" fill="#123D35" stroke="#C5A45A" stroke-width="2"/>
+    <circle cx="510" cy="180" r="14" fill="#142B45" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="2"/>
+    <circle cx="510" cy="420" r="18" fill="#123D35" stroke="#C5A45A" stroke-width="2"/>
+    <circle cx="300" cy="540" r="14" fill="#142B45" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="2"/>
+    <circle cx="90" cy="420" r="16" fill="#123D35" stroke="#C5A45A" stroke-width="2"/>
+    <circle cx="90" cy="180" r="14" fill="#142B45" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="2"/>
+    <!-- Subtle Connection Lines -->
+    <g stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2">
+      <line x1="300" y1="76" x2="300" y2="190"/>
+      <line x1="496" y1="188" x2="395" y2="245"/>
+      <line x1="492" y1="412" x2="395" y2="355"/>
+      <line x1="300" y1="526" x2="300" y2="410"/>
+      <line x1="106" y1="412" x2="205" y2="355"/>
+      <line x1="104" y1="188" x2="205" y2="245"/>
+    </g>
+  </g>
+</svg>

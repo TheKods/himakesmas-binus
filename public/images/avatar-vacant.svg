@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" role="img" aria-label="Slot Posisi Belum Diisi">
+  <rect width="240" height="240" rx="120" fill="#F4F6F5"/>
+  <circle cx="120" cy="120" r="110" stroke="#94A3B8" stroke-width="3" stroke-dasharray="8 8"/>
+  <circle cx="120" cy="94" r="32" stroke="#64748B" stroke-width="3" stroke-dasharray="6 6"/>
+  <path d="M64 192C74 160 94 146 120 146C146 146 166 160 176 192" stroke="#64748B" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+</svg>
