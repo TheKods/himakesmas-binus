@@ -24,12 +24,22 @@ export const organizationInfo = {
   logoPath: "/logo/himakesmas-logo.svg",
   logoAlt: "Logo Placeholder HIMAKESMAS - Himpunan Mahasiswa Kesehatan Masyarakat",
   contact: {
-    emailPlaceholder: "himakesmas.placeholder@example.org (Belum Dikonfirmasi)",
-    instagramPlaceholder: "@himakesmas.placeholder (Belum Dikonfirmasi)",
-    locationPlaceholder:
-      "Lokasi sekretariat akan dicantumkan setelah penetapan dan konfirmasi resmi.",
-    officeHoursPlaceholder:
-      "Jadwal komunikasi akan diumumkan setelah struktur operasional disahkan.",
+    campusName: "Syahdan Campus",
+    centerName: "Student Creativity Development Center (SCDC)",
+    address:
+      "Jl. K. H. Syahdan No. 9, Kemanggisan, Palmerah, Jakarta Barat 11480, 1st Floor",
+    phone: "021 – 534 – 5830, 535 – 0660",
+    fax: "021 – 530 – 0244",
+    ext: "Ext. 2162, 2164",
+    email: "himakesmas@binus.ac.id",
+    instagram: "@HIMAKESMAS_Binus",
+    twitter: "@HIMAKESMAS_Binus",
+    instagramUrl: "https://student-activity.binus.ac.id/",
+    twitterUrl: "https://student-activity.binus.ac.id/",
+    gabungBinusUrl:
+      "https://gabung.binus.ac.id/?utm_source=binus_website&utm_medium=internal_header&utm_content=student-activity.binus.ac.id&utm_campaign=gabung_binus_link",
+    tuitionUrl: "https://gabung.binus.ac.id/tuition-info/",
+    scholarshipUrl: "https://binus.ac.id/scholarship/",
   },
 };
 

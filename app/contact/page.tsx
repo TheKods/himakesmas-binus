@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Mail, AtSign, MapPin, Clock, ShieldAlert, ExternalLink } from "lucide-react";
+import { Mail, AtSign, MapPin, Phone, ShieldAlert, ExternalLink } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
 import { ContactForm } from "@/components/ContactForm";
 import { organizationInfo, organizationStatus } from "@/data/organization";
@@ -12,7 +12,7 @@ const BINUS_SUPPORT_URL =
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Kanal komunikasi placeholder dan formulir kontak HIMAKESMAS 2026.",
+    "Lokasi Syahdan Campus SCDC, informasi kontak, media sosial, dan formulir pesan HIMAKESMAS BINUS 2026.",
 };
 
 export default function ContactPage() {
@@ -65,34 +65,75 @@ export default function ContactPage() {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
-            {/* Contact Info Placeholders */}
+            {/* Contact Info — matching BINUS Student Activity / HIMMAT */}
             <div className="lg:col-span-5 space-y-6">
               <div className="space-y-2">
                 <span className="inline-block text-xs font-bold uppercase tracking-[0.16em] text-brand-green bg-brand-gray px-3 py-1 rounded-full border border-slate-200">
-                  Informasi Kontak
+                  Location &amp; Contact Us
                 </span>
                 <h2 className="text-2xl font-extrabold text-brand-navy">
-                  Kanal Komunikasi HIMAKESMAS
+                  Kontak &amp; Media Sosial
                 </h2>
                 <p className="text-sm text-slate-600 leading-relaxed">
-                  Seluruh detail kontak di bawah ini masih berstatus placeholder
-                  dan tidak mencantumkan alamat, nomor telepon, maupun email
-                  resmi sebelum diverifikasi.
+                  Informasi lokasi kampus BINUS Kemanggisan (Syahdan Campus —
+                  Student Creativity Development Center) serta kanal komunikasi
+                  HIMAKESMAS BINUS.
                 </p>
               </div>
 
               <div className="space-y-4">
                 <div className="p-5 rounded-2xl bg-brand-gray border border-slate-200 flex items-start gap-4">
                   <div className="w-10 h-10 rounded-xl bg-brand-green text-white flex items-center justify-center shrink-0">
+                    <MapPin className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                      Location
+                    </p>
+                    <p className="text-sm font-bold text-brand-navy mt-0.5">
+                      {organizationInfo.contact.campusName}
+                    </p>
+                    <p className="text-xs font-semibold text-brand-green mt-0.5">
+                      {organizationInfo.contact.centerName}
+                    </p>
+                    <p className="text-sm text-slate-700 mt-1 leading-relaxed">
+                      {organizationInfo.contact.address}
+                    </p>
+                  </div>
+                </div>
+
+                <div className="p-5 rounded-2xl bg-brand-gray border border-slate-200 flex items-start gap-4">
+                  <div className="w-10 h-10 rounded-xl bg-brand-navy text-white flex items-center justify-center shrink-0">
+                    <Phone className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                      Phone &amp; Fax
+                    </p>
+                    <p className="text-sm font-semibold text-brand-navy mt-0.5">
+                      Telp: {organizationInfo.contact.phone}
+                    </p>
+                    <p className="text-xs text-slate-600 mt-0.5">
+                      Fax: {organizationInfo.contact.fax} ·{" "}
+                      {organizationInfo.contact.ext}
+                    </p>
+                  </div>
+                </div>
+
+                <div className="p-5 rounded-2xl bg-brand-gray border border-slate-200 flex items-start gap-4">
+                  <div className="w-10 h-10 rounded-xl bg-brand-green text-white flex items-center justify-center shrink-0">
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
                     <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                      Email (Placeholder)
+                      Email
                     </p>
-                    <p className="text-sm font-semibold text-brand-navy break-all mt-0.5">
-                      {organizationInfo.contact.emailPlaceholder}
-                    </p>
+                    <a
+                      href={`mailto:${organizationInfo.contact.email}`}
+                      className="text-sm font-semibold text-brand-navy hover:text-brand-green break-all mt-0.5 inline-block transition-colors"
+                    >
+                      {organizationInfo.contact.email}
+                    </a>
                   </div>
                 </div>
 
@@ -102,39 +143,32 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                      Instagram (Placeholder)
+                      Social Media
                     </p>
-                    <p className="text-sm font-semibold text-brand-navy mt-0.5">
-                      {organizationInfo.contact.instagramPlaceholder}
-                    </p>
-                  </div>
-                </div>
-
-                <div className="p-5 rounded-2xl bg-brand-gray border border-slate-200 flex items-start gap-4">
-                  <div className="w-10 h-10 rounded-xl bg-brand-green text-white flex items-center justify-center shrink-0">
-                    <MapPin className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                      Lokasi Sekretariat
-                    </p>
-                    <p className="text-sm text-slate-700 mt-0.5 leading-relaxed">
-                      {organizationInfo.contact.locationPlaceholder}
-                    </p>
-                  </div>
-                </div>
-
-                <div className="p-5 rounded-2xl bg-brand-gray border border-slate-200 flex items-start gap-4">
-                  <div className="w-10 h-10 rounded-xl bg-brand-navy text-white flex items-center justify-center shrink-0">
-                    <Clock className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                      Waktu Operasional
-                    </p>
-                    <p className="text-sm text-slate-700 mt-0.5 leading-relaxed">
-                      {organizationInfo.contact.officeHoursPlaceholder}
-                    </p>
+                    <div className="mt-1 space-y-1 text-sm">
+                      <p className="text-slate-700">
+                        Instagram:{" "}
+                        <a
+                          href={organizationInfo.contact.instagramUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-semibold text-brand-green hover:underline"
+                        >
+                          {organizationInfo.contact.instagram}
+                        </a>
+                      </p>
+                      <p className="text-slate-700">
+                        Twitter / X:{" "}
+                        <a
+                          href={organizationInfo.contact.twitterUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-semibold text-brand-green hover:underline"
+                        >
+                          {organizationInfo.contact.twitter}
+                        </a>
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>

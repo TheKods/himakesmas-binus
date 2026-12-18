@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Mail, AtSign, MapPin, ExternalLink, ShieldAlert } from "lucide-react";
+import { Mail, Phone, MapPin, AtSign, ExternalLink, ShieldAlert } from "lucide-react";
 import { footerNavigation } from "@/data/navigation";
 import { organizationInfo, organizationStatus } from "@/data/organization";
 
@@ -126,24 +126,92 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Contact & Social Placeholders */}
+          {/* Contact & Social Media — matching BINUS Student Activity / HIMMAT */}
           <div className="lg:col-span-3 space-y-3">
             <h3 className="text-xs font-bold uppercase tracking-wider text-[#F3931B] mb-4">
               Kontak &amp; Media Sosial
             </h3>
             <div className="flex items-start gap-2.5 text-sm text-slate-300">
+              <MapPin className="w-4 h-4 text-[#F3931B] shrink-0 mt-0.5" />
+              <div className="leading-relaxed">
+                <p className="font-semibold text-white">
+                  {organizationInfo.contact.campusName}
+                </p>
+                <p className="text-xs text-slate-300">
+                  {organizationInfo.contact.centerName}
+                </p>
+                <p className="text-xs text-slate-300">
+                  {organizationInfo.contact.address}
+                </p>
+              </div>
+            </div>
+            <div className="flex items-start gap-2.5 text-sm text-slate-300">
+              <Phone className="w-4 h-4 text-[#F3931B] shrink-0 mt-0.5" />
+              <div className="text-xs leading-relaxed">
+                <p className="text-slate-200 font-medium">
+                  {organizationInfo.contact.phone}
+                </p>
+                <p className="text-slate-400">
+                  Fax: {organizationInfo.contact.fax} · {organizationInfo.contact.ext}
+                </p>
+              </div>
+            </div>
+            <div className="flex items-start gap-2.5 text-sm text-slate-300">
               <Mail className="w-4 h-4 text-[#F3931B] shrink-0 mt-0.5" />
-              <span className="break-all">
-                {organizationInfo.contact.emailPlaceholder}
-              </span>
+              <a
+                href={`mailto:${organizationInfo.contact.email}`}
+                className="text-slate-200 hover:text-white transition-colors break-all"
+              >
+                {organizationInfo.contact.email}
+              </a>
             </div>
             <div className="flex items-start gap-2.5 text-sm text-slate-300">
               <AtSign className="w-4 h-4 text-[#F3931B] shrink-0 mt-0.5" />
-              <span>{organizationInfo.contact.instagramPlaceholder}</span>
+              <div className="flex flex-wrap gap-x-3 gap-y-1 text-xs">
+                <a
+                  href={organizationInfo.contact.instagramUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-slate-200 hover:text-[#F3931B] transition-colors"
+                >
+                  IG: {organizationInfo.contact.instagram}
+                </a>
+                <a
+                  href={organizationInfo.contact.twitterUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-slate-200 hover:text-[#F3931B] transition-colors"
+                >
+                  X: {organizationInfo.contact.twitter}
+                </a>
+              </div>
             </div>
-            <div className="flex items-start gap-2.5 text-sm text-slate-300">
-              <MapPin className="w-4 h-4 text-[#F3931B] shrink-0 mt-0.5" />
-              <span>{organizationInfo.contact.locationPlaceholder}</span>
+            <div className="pt-2 flex flex-wrap gap-2">
+              <a
+                href={organizationInfo.contact.gabungBinusUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-[#F3931B] hover:bg-[#E48118] text-white text-[11px] font-bold uppercase tracking-wide transition-colors"
+              >
+                <span>Mulai Dari Sini</span>
+                <ExternalLink className="w-3 h-3" />
+              </a>
+              <a
+                href={organizationInfo.contact.tuitionUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white text-[11px] font-semibold uppercase tracking-wide transition-colors"
+              >
+                <span>Tuition Info</span>
+              </a>
+              <a
+                href={organizationInfo.contact.scholarshipUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white text-[11px] font-semibold uppercase tracking-wide transition-colors"
+              >
+                <span>Scholarships</span>
+              </a>
             </div>
           </div>
         </div>
