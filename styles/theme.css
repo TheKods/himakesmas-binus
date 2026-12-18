@@ -8,9 +8,13 @@
   --brand-gray: #F4F6F5;
   --brand-gold: #C5A45A;
   --brand-gold-soft: #EFE6D0;
-  --text-primary: #142B45;
+  --binus-blue: #0090D1;
+  --binus-blue-dark: #006FA3;
+  --binus-orange: #F3931B;
+  --binus-orange-dark: #DB800E;
+  --text-primary: #1A1A1A;
   --text-secondary: #475569;
-  --border-subtle: #E2E8E6;
+  --border-subtle: #E2E8F0;
 }
 
 @theme inline {
@@ -22,6 +26,10 @@
   --color-brand-gray: var(--brand-gray);
   --color-brand-gold: var(--brand-gold);
   --color-brand-gold-soft: var(--brand-gold-soft);
+  --color-binus-blue: var(--binus-blue);
+  --color-binus-blue-dark: var(--binus-blue-dark);
+  --color-binus-orange: var(--binus-orange);
+  --color-binus-orange-dark: var(--binus-orange-dark);
   --font-sans: var(--font-plus-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 

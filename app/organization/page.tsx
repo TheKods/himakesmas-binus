@@ -46,12 +46,13 @@ function MemberCard({ member }: { member: OrganizationMember }) {
 
   return (
     <div className="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md hover:border-brand-green/40 transition-all flex flex-col items-center text-center">
-      <div className="relative w-22 h-22 rounded-full overflow-hidden border-2 border-brand-gold/70 mb-4 bg-brand-navy">
+      <div className="relative w-24 h-24 rounded-full overflow-hidden border-2 border-binus-blue/70 mb-4 bg-brand-navy">
         <Image
           src={member.image}
-          alt={`Foto profil placeholder ${member.name} — ${member.role}`}
+          alt={`Foto profil ${member.name} — ${member.role}`}
           fill
-          className="object-cover"
+          sizes="96px"
+          className="object-cover object-top"
         />
       </div>
       <span className="text-[11px] font-bold uppercase tracking-wider text-brand-green bg-brand-gray px-3 py-1 rounded-full border border-slate-200">

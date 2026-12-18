@@ -24,7 +24,7 @@ export const organizationMembers: OrganizationMember[] = [
     period: organizationPeriod,
     description:
       "Mendampingi Ketua Umum dalam pengawasan internal, harmonisasi antar divisi, serta evaluasi ketercapaian program kerja.",
-    image: "/images/avatar-placeholder.svg",
+    image: "/images/members/wakil-ketua-umum.jpeg",
     initials: "MR",
   },
   {
@@ -108,7 +108,7 @@ export const organizationMembers: OrganizationMember[] = [
     period: organizationPeriod,
     description:
       "Merancang dan mengoordinasikan program penyuluhan kesehatan, aksi sosial, serta kolaborasi langsung bersama masyarakat.",
-    image: "/images/avatar-placeholder.svg",
+    image: "/images/members/kepala-divisi-pengabdian-masyarakat.jpeg",
     initials: "AF",
   },
   {

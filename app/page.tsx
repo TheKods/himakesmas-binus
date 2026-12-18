@@ -26,84 +26,74 @@ export default function HomePage() {
 
   return (
     <div>
-      {/* HERO SECTION — Academic Graph-Paper Editorial Style */}
-      <section className="relative overflow-hidden bg-[#F8FAFA] text-brand-navy border-b border-slate-200/80">
+      {/* HERO SECTION — Exact BINUS Student Activity Portal Graph-Paper Style */}
+      <section className="relative overflow-hidden bg-[#F8FBFE] text-slate-900 border-b border-slate-200">
         <Image
           src="/images/hero-illustration.svg"
-          alt="Ilustrasi akademik kesehatan masyarakat HIMAKESMAS"
+          alt="Ilustrasi akademik kesehatan masyarakat HIMAKESMAS BINUS"
           fill
           priority
           className="object-cover object-center pointer-events-none select-none"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-white/55 via-white/35 to-[#F4F6F5]/85 pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-b from-white/40 via-white/20 to-[#F8FBFE]/80 pointer-events-none" />
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-18 sm:py-24 lg:py-28">
-          <div className="max-w-3xl mx-auto text-center space-y-6">
-            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border border-brand-green/20 text-brand-green text-xs font-bold tracking-wider uppercase shadow-sm">
-              <span>{organizationInfo.contextLine}</span>
-            </span>
-
-            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black tracking-[0.06em] text-brand-navy leading-none">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-24 sm:pt-28 sm:pb-28 lg:pt-32 lg:pb-32">
+          <div className="max-w-3xl mx-auto text-center space-y-5">
+            <h1 className="text-5xl sm:text-7xl lg:text-[84px] font-black tracking-[0.06em] text-[#111827] leading-none drop-shadow-[0_2px_0_rgba(255,255,255,0.9)]">
               {organizationInfo.shortName}
             </h1>
 
-            <p className="text-lg sm:text-xl lg:text-2xl font-semibold text-brand-green italic">
-              ( {organizationInfo.fullName} )
+            <p className="text-lg sm:text-2xl font-medium text-slate-800 italic">
+              ( Himpunan Mahasiswa Kesehatan Masyarakat Bina Nusantara )
             </p>
 
-            <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl mx-auto bg-white/75 backdrop-blur-[2px] px-5 py-3 rounded-2xl border border-slate-200/70">
-              {organizationInfo.heroDescription}
-            </p>
-
-            <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.16em] text-brand-gold">
-              &ldquo;{organizationInfo.tagline}&rdquo;
-            </p>
-
-            <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
+            <div className="flex flex-wrap items-center justify-center gap-3.5 pt-3">
               <Link
-                href="/about"
-                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-brand-gold text-brand-navy font-extrabold text-sm tracking-wide hover:opacity-95 transition-opacity shadow-md"
+                href="/contact"
+                className="inline-flex items-center gap-2 px-8 py-3 rounded-full bg-binus-orange text-white font-extrabold text-sm tracking-wider uppercase hover:bg-binus-orange-dark transition-colors shadow-md"
               >
-                <span>Discover More</span>
-                <ArrowRight className="w-4 h-4" />
+                <span>JOIN US NOW</span>
               </Link>
               <Link
                 href="/activities"
-                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-brand-green text-white font-semibold text-sm tracking-wide hover:bg-brand-green-light transition-colors shadow-md"
+                className="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-binus-blue text-white font-bold text-sm tracking-wide hover:bg-binus-blue-dark transition-colors shadow-md"
               >
                 <span>Explore Activities</span>
+                <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
           </div>
+        </div>
+      </section>
 
-          {/* Quick Institutional Highlights */}
-          <div className="mt-14 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto">
-            <div className="rounded-2xl bg-white/90 backdrop-blur-sm border border-slate-200/80 p-5 shadow-sm text-center">
-              <p className="text-2xl font-extrabold text-brand-green">2026</p>
-              <p className="text-sm font-bold text-brand-navy mt-1">
-                Tahun Pengembangan
-              </p>
-              <p className="text-xs text-slate-600 mt-1">
-                Penyusunan identitas, struktur, dan tata kelola awal.
-              </p>
-            </div>
-            <div className="rounded-2xl bg-white/90 backdrop-blur-sm border border-slate-200/80 p-5 shadow-sm text-center">
-              <p className="text-2xl font-extrabold text-brand-green">11 + 1</p>
-              <p className="text-sm font-bold text-brand-navy mt-1">
-                Struktur Kepengurusan
-              </p>
-              <p className="text-xs text-slate-600 mt-1">
-                11 pengurus terdata &amp; 1 slot divisi menunggu konfirmasi.
+      {/* BINUS-STYLE PINNED BLUE ANNOUNCEMENT BANNER */}
+      <section className="relative -mt-10 z-10 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-5xl mx-auto rounded-2xl bg-gradient-to-r from-binus-blue via-[#0082BE] to-brand-navy text-white p-6 sm:p-8 shadow-xl border border-white/20">
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div className="space-y-2 max-w-2xl">
+              <span className="inline-block px-3 py-1 rounded-full bg-white/15 text-xs font-bold uppercase tracking-wider text-amber-300">
+                HIMAKESMAS BINUS · {organizationInfo.year}
+              </span>
+              <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight">
+                {organizationInfo.tagline}
+              </h2>
+              <p className="text-sm text-sky-100 leading-relaxed">
+                {organizationInfo.heroDescription}
               </p>
             </div>
-            <div className="rounded-2xl bg-white/90 backdrop-blur-sm border border-slate-200/80 p-5 shadow-sm text-center">
-              <p className="text-2xl font-extrabold text-brand-green">6 Misi</p>
-              <p className="text-sm font-bold text-brand-navy mt-1">
-                Pilar Kontribusi
-              </p>
-              <p className="text-xs text-slate-600 mt-1">
-                Akademik, riset, kepemimpinan, edukasi, dan kolaborasi.
-              </p>
+            <div className="grid grid-cols-3 gap-3 shrink-0 text-center">
+              <div className="rounded-xl bg-white/10 px-4 py-3 border border-white/15">
+                <p className="text-xl font-extrabold text-amber-300">2026</p>
+                <p className="text-[11px] text-sky-100 mt-0.5">Periode</p>
+              </div>
+              <div className="rounded-xl bg-white/10 px-4 py-3 border border-white/15">
+                <p className="text-xl font-extrabold text-amber-300">11+1</p>
+                <p className="text-[11px] text-sky-100 mt-0.5">Pengurus</p>
+              </div>
+              <div className="rounded-xl bg-white/10 px-4 py-3 border border-white/15">
+                <p className="text-xl font-extrabold text-amber-300">6</p>
+                <p className="text-[11px] text-sky-100 mt-0.5">Pilar Misi</p>
+              </div>
             </div>
           </div>
         </div>
@@ -242,9 +232,10 @@ export default function HomePage() {
                 <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-brand-gold/60 mb-4 bg-brand-navy">
                   <Image
                     src={member.image}
-                    alt={`Foto profil placeholder ${member.name} - ${member.role}`}
+                    alt={`Foto profil ${member.name} - ${member.role}`}
                     fill
-                    className="object-cover"
+                    sizes="80px"
+                    className="object-cover object-top"
                   />
                 </div>
                 <span className="text-[11px] font-bold uppercase tracking-wider text-brand-green bg-white px-2.5 py-0.5 rounded-full border border-slate-200">
@@ -274,7 +265,7 @@ export default function HomePage() {
           />
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {activities.map((activity) => (
+            {activities.slice(0, 3).map((activity) => (
               <article
                 key={activity.slug}
                 className="bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col"
