@@ -43,8 +43,8 @@ export const galleryItems: GalleryItem[] = [
     image: "/images/gallery-education.svg",
     alt: "Ilustrasi edukasi dan literasi kesehatan",
     label: "Ilustrasi",
-    externalUrl: "https://teachforindonesia.org/",
-    externalLabel: "Teach For Indonesia BINUS",
+    externalUrl: "https://student-activity.binus.ac.id/tfisc/",
+    externalLabel: "TFISC BINUS",
   },
   {
     id: "gal-pengurus-1",
@@ -67,8 +67,8 @@ export const galleryItems: GalleryItem[] = [
     image: "/images/gallery-social.svg",
     alt: "Ilustrasi kegiatan sosial dan pengabdian masyarakat",
     label: "Ilustrasi",
-    externalUrl: "https://teachforindonesia.org/",
-    externalLabel: "Teach For Indonesia BINUS",
+    externalUrl: "https://student-activity.binus.ac.id/tfisc/",
+    externalLabel: "TFISC BINUS",
   },
   {
     id: "gal-aka-1",

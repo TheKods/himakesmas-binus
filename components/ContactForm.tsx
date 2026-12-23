@@ -1,7 +1,8 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { Send, CheckCircle2, Info, ExternalLink } from "lucide-react";
+import { Send, CheckCircle2, Info, ExternalLink, Mail } from "lucide-react";
+import { organizationInfo } from "@/data/organization";
 
 const GABUNG_BINUS_URL =
   "https://gabung.binus.ac.id/?utm_source=binus_website&utm_medium=internal_header&utm_content=student-activity.binus.ac.id&utm_campaign=gabung_binus_link";
@@ -20,22 +21,35 @@ export function ContactForm() {
   };
 
   if (submitted) {
+    const mailtoHref = `mailto:${organizationInfo.contact.email}?subject=${encodeURIComponent(
+      `[HIMAKESMAS] ${subject} — ${name}`
+    )}&body=${encodeURIComponent(
+      `Nama: ${name}\nEmail: ${email}\nTopik: ${subject}\n\nPesan:\n${message}`
+    )}`;
+
     return (
       <div className="bg-brand-gray rounded-2xl border border-brand-green/20 p-8 text-center space-y-4">
         <div className="w-12 h-12 rounded-full bg-brand-green text-white flex items-center justify-center mx-auto">
           <CheckCircle2 className="w-6 h-6" />
         </div>
         <h3 className="text-xl font-bold text-brand-navy">
-          Pesan Anda Siap Diteruskan (Mode Pratinjau)
+          Pesan Anda Siap Dikirim
         </h3>
         <p className="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
           Terima kasih, <strong>{name}</strong>. Karena website ini berjalan
-          sebagai versi statis awal tanpa server backend berbayar dan alamat
-          email resmi belum dikonfirmasi, pesan ini belum dikirim ke kotak masuk
-          eksternal. Setelah kanal resmi aktif, formulir ini dapat dihubungkan
-          ke layanan formulir atau email resmi HIMAKESMAS.
+          secara statis tanpa server backend, klik tombol{" "}
+          <strong>Kirim via Email</strong> di bawah untuk meneruskan pesan ini
+          langsung ke <strong>{organizationInfo.contact.email}</strong> melalui
+          aplikasi email Anda.
         </p>
         <div className="flex flex-wrap items-center justify-center gap-3">
+          <a
+            href={mailtoHref}
+            className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-brand-green text-white text-sm font-bold hover:bg-brand-green-light transition-colors"
+          >
+            <Mail className="w-4 h-4" />
+            <span>Kirim via Email</span>
+          </a>
           <a
             href={GABUNG_BINUS_URL}
             target="_blank"
@@ -53,7 +67,7 @@ export function ContactForm() {
               setEmail("");
               setMessage("");
             }}
-            className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-brand-green text-white text-sm font-semibold hover:bg-brand-green-light transition-colors"
+            className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-white border border-slate-300 text-brand-navy text-sm font-semibold hover:bg-slate-100 transition-colors"
           >
             Kirim Pesan Lain
           </button>
@@ -67,8 +81,10 @@ export function ContactForm() {
       <div className="p-3.5 rounded-xl bg-brand-gray border border-slate-200 flex items-start gap-2.5 text-xs text-slate-600">
         <Info className="w-4 h-4 text-brand-green shrink-0 mt-0.5" />
         <span>
-          Formulir ini berfungsi dalam mode pratinjau lokal hingga alamat email
-          resmi HIMAKESMAS dikonfirmasi dan diintegrasikan.
+          Website berjalan secara statis: setelah menekan Kirim Pesan, Anda dapat
+          langsung meneruskan pesan ke{" "}
+          <strong>{organizationInfo.contact.email}</strong> melalui aplikasi
+          email.
         </span>
       </div>
 

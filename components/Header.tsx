@@ -165,6 +165,7 @@ export function Header() {
                 <Link
                   key={item.href}
                   href={item.href}
+                  aria-current={active ? "page" : undefined}
                   className={`group relative px-3 xl:px-3.5 py-3 text-[13.5px] whitespace-nowrap transition-colors duration-200 focus:outline-none focus-visible:text-[#0090D1] ${
                     active
                       ? "text-[#1078B9] font-semibold"
@@ -207,6 +208,7 @@ export function Header() {
                 <Link
                   key={item.href}
                   href={item.href}
+                  aria-current={active ? "page" : undefined}
                   onClick={() => setMobileOpen(false)}
                   className={`px-4 py-2.5 rounded-xl text-sm transition-colors ${
                     active

@@ -78,8 +78,8 @@ export const activities: Activity[] = [
     ],
     documentationNote:
       "Belum ada foto dokumentasi asli karena program masih berada pada tahap perencanaan 2026.",
-    externalUrl: "https://teachforindonesia.org/",
-    externalLabel: "Teach For Indonesia BINUS",
+    externalUrl: "https://student-activity.binus.ac.id/tfisc/",
+    externalLabel: "TFISC BINUS",
   },
   {
     slug: "seminar-nasional-kesehatan-masyarakat-dan-mental-health",
@@ -132,7 +132,7 @@ export const activities: Activity[] = [
     summary:
       "Ajang penyambutan mahasiswa baru dan pengenalan profil, divisi, serta peluang pengembangan diri di HIMAKESMAS.",
     description:
-      "Seperti tradisi Welcoming Party dan Expo Himpunan pada ekosistem Student Activity BINUS University, acara ini memperkenalkan visi, misi, 8 bidang divisi, serta alur keikutsertaan mahasiswa baru dalam kegiatan akademik, riset, dan pengabdian masyarakat.",
+      "Seperti tradisi Welcoming Party dan Expo Himpunan pada ekosistem Student Activity BINUS University, acara ini memperkenalkan visi, misi, 7 bidang divisi, serta alur keikutsertaan mahasiswa baru dalam kegiatan akademik, riset, dan pengabdian masyarakat.",
     image: "/images/gallery-committee.svg",
     imageAlt: "Ilustrasi Welcoming Party dan Expo HIMAKESMAS BINUS",
     isIllustration: true,
@@ -187,7 +187,7 @@ export const activities: Activity[] = [
     ],
     documentationNote:
       "Dokumentasi foto asli hanya akan ditampilkan setelah kegiatan P2M benar-benar terlaksana.",
-    externalUrl: "https://teachforindonesia.org/",
-    externalLabel: "Teach For Indonesia BINUS",
+    externalUrl: "https://student-activity.binus.ac.id/tfisc/",
+    externalLabel: "TFISC BINUS",
   },
 ];

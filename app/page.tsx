@@ -34,6 +34,7 @@ export default function HomePage() {
           alt="Ilustrasi akademik kesehatan masyarakat HIMAKESMAS BINUS"
           fill
           priority
+          sizes="100vw"
           className="object-cover object-center pointer-events-none select-none"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-white/40 via-white/20 to-[#F8FBFE]/80 pointer-events-none" />

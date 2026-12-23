@@ -89,8 +89,8 @@ export const articles: Article[] = [
     thumbnailAlt: "Ilustrasi artikel pengabdian masyarakat",
     isSample: true,
     sampleLabel: "Contoh Artikel",
-    externalUrl: "https://teachforindonesia.org/",
-    externalLabel: "Teach For Indonesia BINUS",
+    externalUrl: "https://student-activity.binus.ac.id/tfisc/",
+    externalLabel: "TFISC BINUS",
     content: [
       "Artikel ini merupakan contoh tulisan pada kategori Community Service.",
       "Program pengabdian masyarakat akan jauh lebih bermakna apabila dirancang bersama warga, bukan hanya untuk warga. Proses mendengarkan kebutuhan setempat, memahami konteks budaya, serta melibatkan tokoh komunitas menjadikan edukasi kesehatan lebih berkelanjutan.",
